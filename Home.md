@@ -1,10 +1,3 @@
----
-title: Information Classification for Confluence
-description: Classify Confluence pages with configurable security levels.
-section: information-classification
-order: 1
-slug: index
----
 
 # Information Classification for Confluence
 

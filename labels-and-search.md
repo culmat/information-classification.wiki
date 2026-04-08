@@ -1,10 +1,3 @@
----
-title: Labels and Search
-description: CQL search, label import, and label export.
-section: information-classification
-order: 50
-slug: labels-and-search
----
 
 # Labels and Search
 

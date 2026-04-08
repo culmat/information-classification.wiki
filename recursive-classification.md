@@ -1,10 +1,3 @@
----
-title: Recursive Classification
-description: Tree classification, async processing, and progress tracking.
-section: information-classification
-order: 40
-slug: recursive-classification
----
 
 # Recursive Classification
 

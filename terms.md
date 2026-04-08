@@ -1,10 +1,3 @@
----
-title: End User Terms
-description: End user terms, governing law, and support terms.
-section: information-classification
-order: 70
-slug: terms
----
 
 # End User Terms
 

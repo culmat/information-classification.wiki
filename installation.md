@@ -1,9 +1,3 @@
----
-title: Installation
-description: Install from the Marketplace and first-time setup.
-section: information-classification
-order: 10
----
 
 # Installation
 

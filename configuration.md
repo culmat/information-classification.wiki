@@ -1,9 +1,3 @@
----
-title: Configuration
-description: Configure global classification levels and behavior.
-section: information-classification
-order: 10
----
 
 # Configuration
 

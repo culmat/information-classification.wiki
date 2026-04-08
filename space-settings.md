@@ -1,10 +1,3 @@
----
-title: Space Settings
-description: Per-space level overrides and space defaults.
-section: information-classification
-order: 20
-slug: space-settings
----
 
 # Space Settings
 

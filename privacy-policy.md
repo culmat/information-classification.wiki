@@ -1,10 +1,3 @@
----
-title: Privacy Policy
-description: What data is collected, where it is stored, and GDPR rights.
-section: information-classification
-order: 60
-slug: privacy-policy
----
 
 # Privacy Policy
 

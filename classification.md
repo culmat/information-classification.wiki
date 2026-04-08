@@ -1,9 +1,3 @@
----
-title: Classification
-description: How to classify a page, the byline badge, and restriction warnings.
-section: information-classification
-order: 30
----
 
 # Classification
 
