@@ -1,3 +1,11 @@
+---
+title: Information Classification for Confluence
+description: Classify Confluence pages with configurable security levels.
+section: information-classification
+order: 1
+slug: index
+---
+
 # Information Classification for Confluence
 
 **Information Classification** lets teams classify Confluence pages with configurable security levels. Every page shows its classification in the byline, giving readers immediate context about how the content should be handled.
@@ -12,36 +20,37 @@
 
 ## Features at a glance
 
-- **Byline badge** — instantly see a page's classification
-- **ISO 27001 defaults** — ships with Public, Internal, Confidential, and Secret levels
-- **Fully configurable** — rename, recolor, add, or remove levels; set descriptions, contacts, and links per level
-- **Multilingual** — level names and descriptions support multiple languages
-- **Recursive classification** — classify an entire page tree with progress tracking
-- **Restriction warnings** — warns when a classified page lacks matching view restrictions
-- **Labels and CQL** — search classified pages with CQL aliases; import/export classification via labels
-- **Per-space overrides** — space admins can restrict available levels and set a space default
-- **Statistics** — coverage and distribution charts for administrators
-- **Audit trail** — full history of classification changes per page
+- **Byline badge** - instantly see a page's classification
+- **ISO 27001 defaults** - ships with Public, Internal, Confidential, and Secret levels
+- **Fully configurable** - rename, recolor, add, or remove levels; set descriptions, contacts, and links per level
+- **Multilingual** - level names and descriptions support multiple languages
+- **Recursive classification** - classify an entire page tree with progress tracking
+- **Restriction warnings** - warns when a classified page lacks matching view restrictions
+- **Labels and CQL** - search classified pages with CQL aliases; import/export classification via labels
+- **Per-space overrides** - space admins can restrict available levels and set a space default
+- **Statistics** - coverage and distribution charts for administrators
+- **Audit trail** - full history of classification changes per page
 
 **For administrators:**
+
 - Global settings to manage levels, contacts, links, and languages
 - Label import/export wizards for bulk operations
 - Per-space configuration and statistics
 
 ## Read on
 
-|  |  |
-|------|-------------|
-| [Installation](Installation) | Install from the Marketplace and first-time setup |
-| [Configuration](Configuration) | Global settings: levels, contacts, links, languages |
-| [Space Settings](Space-Settings) | Per-space level overrides and space defaults |
-| [Classification](Classification) | How to classify a page, the byline badge, and restriction warnings |
-| [Recursive Classification](Recursive-Classification) | Tree classification, async processing, and progress tracking |
-| [Labels and Search](Labels-and-Search) | CQL search, label import, and label export |
+|                                                      |                                                                    |
+| ---------------------------------------------------- | ------------------------------------------------------------------ |
+| [Installation](Installation)                         | Install from the Marketplace and first-time setup                  |
+| [Configuration](Configuration)                       | Global settings: levels, contacts, links, languages                |
+| [Space Settings](Space-Settings)                     | Per-space level overrides and space defaults                       |
+| [Classification](Classification)                     | How to classify a page, the byline badge, and restriction warnings |
+| [Recursive Classification](Recursive-Classification) | Tree classification, async processing, and progress tracking       |
+| [Labels and Search](Labels-and-Search)               | CQL search, label import, and label export                         |
 
 ## Trust & Legal
 
-|  |  |
-|------|-------------|
+|                                  |                                                             |
+| -------------------------------- | ----------------------------------------------------------- |
 | [Privacy Policy](Privacy-Policy) | What data is collected, where it is stored, and GDPR rights |
-| [Terms](Terms) | End user terms, governing law, and support terms |
+| [Terms](Terms)                   | End user terms, governing law, and support terms            |

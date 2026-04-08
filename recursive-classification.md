@@ -1,3 +1,11 @@
+---
+title: Recursive Classification
+description: Tree classification, async processing, and progress tracking.
+section: information-classification
+order: 40
+slug: recursive-classification
+---
+
 # Recursive Classification
 
 Recursive classification lets you apply a classification level to a page and all of its sub-pages in one operation.
@@ -16,10 +24,10 @@ Only sub-pages that currently have a different classification are updated. Pages
 
 The app automatically chooses the processing mode based on the number of pages:
 
-| Pages to update | Mode | Behavior |
-|----------------|------|----------|
-| Up to 50 | Synchronous | Processed immediately, result shown in the dialog |
-| More than 50 | Asynchronous | Parent page classified immediately, sub-pages processed in the background |
+| Pages to update | Mode         | Behavior                                                                  |
+| --------------- | ------------ | ------------------------------------------------------------------------- |
+| Up to 50        | Synchronous  | Processed immediately, result shown in the dialog                         |
+| More than 50    | Asynchronous | Parent page classified immediately, sub-pages processed in the background |
 
 ### Asynchronous processing
 
@@ -28,7 +36,7 @@ For large page trees, the app:
 1. Classifies the parent page immediately.
 2. Queues the remaining sub-pages for background processing.
 3. Shows a progress bar with an estimated time of arrival.
-4. You can close the dialog — processing continues in the background.
+4. You can close the dialog - processing continues in the background.
 5. Re-open the dialog on the same page to see current progress.
 
 Progress updates appear every 10 pages. When complete, the dialog shows the final count of classified and failed pages.
@@ -39,4 +47,4 @@ Synchronous processing has a 20-second time limit. If the operation times out (e
 
 ## Reclassification
 
-Administrators can also reclassify all pages at a given level to a different level — for example, when removing or renaming a level. This is available in the global [Configuration](Configuration) under the Levels tab and uses the same asynchronous processing pipeline.
+Administrators can also reclassify all pages at a given level to a different level - for example, when removing or renaming a level. This is available in the global [Configuration](Configuration) under the Levels tab and uses the same asynchronous processing pipeline.

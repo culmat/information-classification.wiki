@@ -1,14 +1,22 @@
+---
+title: Privacy Policy
+description: What data is collected, where it is stored, and GDPR rights.
+section: information-classification
+order: 60
+slug: privacy-policy
+---
+
 # Privacy Policy
 
 **Information Classification for Confluence**
 
 ## Provider and Contact
 
-| | |
-|--|--|
-| Name | Matthias Cullmann |
+|         |                                     |
+| ------- | ----------------------------------- |
+| Name    | Matthias Cullmann                   |
 | Contact | [culm@culm.at](mailto:culm@culm.at) |
-| Website | [culm.at](https://culm.at) |
+| Website | [culm.at](https://culm.at)          |
 
 ## How the App Works
 
@@ -20,21 +28,21 @@ The app stores the following data:
 
 **In Confluence content properties (on each classified page):**
 
-| Data | Purpose |
-|------|---------|
-| Classification level ID | Record the page's current classification level |
+| Data                                   | Purpose                                                                                             |
+| -------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Classification level ID                | Record the page's current classification level                                                      |
 | Atlassian account ID of the classifier | Record who classified the page. This is an opaque platform identifier, not a name or email address. |
-| Classification timestamp | Record when the classification was made |
-| Classification history | Audit trail of level changes (up to 300 entries per page) |
-| Byline display data | Title and tooltip for the classification badge |
+| Classification timestamp               | Record when the classification was made                                                             |
+| Classification history                 | Audit trail of level changes (up to 300 entries per page)                                           |
+| Byline display data                    | Title and tooltip for the classification badge                                                      |
 
 **In Forge Key-Value Storage (per-installation, hosted by Atlassian):**
 
-| Data | Purpose |
-|------|---------|
-| Global configuration | Classification levels, default level, contacts, links, languages |
-| Space configurations | Per-space level overrides and defaults |
-| Async job state | Temporary progress data for bulk operations (automatically cleaned up) |
+| Data                 | Purpose                                                                |
+| -------------------- | ---------------------------------------------------------------------- |
+| Global configuration | Classification levels, default level, contacts, links, languages       |
+| Space configurations | Per-space level overrides and defaults                                 |
+| Async job state      | Temporary progress data for bulk operations (automatically cleaned up) |
 
 ## What Data Is NOT Stored
 
@@ -45,7 +53,7 @@ The app stores the following data:
 
 ## Where Data Is Stored
 
-All data is stored within the Atlassian platform — either as Confluence content properties or in Forge Key-Value Storage. The Provider does not operate any servers or infrastructure outside of Atlassian's platform. Data never leaves Atlassian's infrastructure. The Provider has no access to customer data at runtime.
+All data is stored within the Atlassian platform - either as Confluence content properties or in Forge Key-Value Storage. The Provider does not operate any servers or infrastructure outside of Atlassian's platform. Data never leaves Atlassian's infrastructure. The Provider has no access to customer data at runtime.
 
 Data residency is governed entirely by [Atlassian's data residency policies](https://www.atlassian.com/trust/privacy/data-residency).
 
@@ -78,4 +86,4 @@ For questions about this privacy policy or the app's data practices, contact [cu
 
 ---
 
-*Last updated: 7 April 2026*
+_Last updated: 7 April 2026_

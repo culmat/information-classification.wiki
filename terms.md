@@ -1,3 +1,11 @@
+---
+title: End User Terms
+description: End user terms, governing law, and support terms.
+section: information-classification
+order: 70
+slug: terms
+---
+
 # End User Terms
 
 **Information Classification for Confluence**
@@ -10,15 +18,15 @@ The following Provider-Specific Terms apply in addition to the Standard Agreemen
 
 ## Provider
 
-| | |
-|--|--|
-| Name | Matthias Cullmann |
+|         |                                     |
+| ------- | ----------------------------------- |
+| Name    | Matthias Cullmann                   |
 | Contact | [culm@culm.at](mailto:culm@culm.at) |
-| Website | [culm.at](https://culm.at) |
+| Website | [culm.at](https://culm.at)          |
 
 ## Product
 
-Information Classification for Confluence — a Confluence Cloud app that enables teams to classify pages with configurable security levels, colored byline badges, and recursive tree classification.
+Information Classification for Confluence - a Confluence Cloud app that enables teams to classify pages with configurable security levels, colored byline badges, and recursive tree classification.
 
 ## Governing Law and Courts
 
@@ -26,7 +34,7 @@ The "Governing Law" (as defined in Section 19.2 of the Standard Agreement) is th
 
 ## Support
 
-Support requests may be sent to [culm@culm.at](mailto:culm@culm.at) or filed via the [issue tracker](https://github.com/culmat/information-classification/issues). The Provider will respond within 5 business days (Mon–Fri, 09:00–17:00 CET).
+Support requests may be sent to [culm@culm.at](mailto:culm@culm.at) or filed via the [issue tracker](https://github.com/culmat/information-classification/issues). The Provider will respond within 5 business days (Mon-Fri, 09:00-17:00 CET).
 
 ## Data Processing
 
@@ -42,8 +50,8 @@ The app relies on the security measures provided by the Atlassian Forge platform
 
 ## Acceptable Use
 
-The app is intended for information classification and awareness within Confluence. It helps teams label content according to organizational policies. It does not enforce access controls — classification labels are advisory. Page view restrictions must be managed separately through Confluence's built-in permission system.
+The app is intended for information classification and awareness within Confluence. It helps teams label content according to organizational policies. It does not enforce access controls - classification labels are advisory. Page view restrictions must be managed separately through Confluence's built-in permission system.
 
 ---
 
-*Last updated: 7 April 2026*
+_Last updated: 7 April 2026_
